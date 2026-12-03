@@ -115,7 +115,7 @@
     "@esbuild-plugins/node-globals-polyfill": "^0.2.3",
     "@eslint/js": "^9.35.0",
     "@inquirer/prompts": "^8.0.2",
-    "@pandacss/dev": "^0.54.0",
+    "@pandacss/dev": "^2.6.0",
     "@types/babel__core": "^7.20.5",
     "@types/command-line-usage": "^5.0.4",
     "@types/cross-spawn": "^6.0.6",
