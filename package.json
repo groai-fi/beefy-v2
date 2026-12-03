@@ -66,7 +66,7 @@
     "date-fns": "^4.1.0",
     "escape-string-regexp": "^5.0.0",
     "i18next": "^20.6.1",
-    "lodash-es": "^4.17.21",
+    "lodash-es": "^4.18.1",
     "p-queue": "^8.1.1",
     "re-reselect": "^5.1.0",
     "react": "^18.3.1",
